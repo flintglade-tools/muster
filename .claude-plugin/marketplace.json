@@ -1,0 +1,7 @@
+{
+  "name": "muster",
+  "owner": { "name": "Flintglade", "url": "https://flintglade.com" },
+  "plugins": [
+    { "name": "muster", "source": "./", "description": "Find an MCP server that answers, and check one before you add it" }
+  ]
+}

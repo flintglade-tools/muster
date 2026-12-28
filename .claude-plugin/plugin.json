@@ -1,0 +1,9 @@
+{
+  "name": "muster",
+  "version": "1.0.0",
+  "description": "Find an MCP server that answers, and check one before you add it",
+  "author": { "name": "Flintglade", "url": "https://flintglade.com" },
+  "homepage": "https://muster.flintglade-tools.workers.dev",
+  "repository": "https://github.com/flintglade-tools/muster",
+  "license": "MIT"
+}

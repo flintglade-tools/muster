@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "muster": { "type": "http", "url": "https://muster.flintglade-tools.workers.dev/mcp" }
+  }
+}
