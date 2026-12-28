@@ -5,7 +5,7 @@ description: Find an MCP server or a pay-per-call API that answers today, or che
 
 # Check MCP servers with Muster
 
-113,000 MCP servers and paid (x402) APIs, with whether each one answered, how fast, how many tools it shows and roughly how many tokens those tools take to load. No key needed.
+109,000 MCP servers, and paid (x402) APIs, with whether each one answered, how fast, how many tools it shows and roughly how many tokens those tools take to load. No key needed.
 
 ## Find one
 

@@ -1,6 +1,6 @@
 # Muster
 
-Find an MCP server or a pay-per-call API that answers today, by what it does. 109,000 servers from the official registry and 3,700 paid APIs, on [the site](https://muster.flintglade-tools.workers.dev) or from your agent.
+Find an MCP server or a pay-per-call API that answers today, by what it does. 109,000 servers from the official registry, and the paid APIs their makers run, on [the site](https://muster.flintglade-tools.workers.dev) or from your agent.
 
 ## Install
 
